@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SPA-new/static/css/main.e6c13ad2.css",
+    "main.js": "/SPA-new/static/js/main.a1ccdf07.js",
+    "index.html": "/SPA-new/index.html",
+    "main.e6c13ad2.css.map": "/SPA-new/static/css/main.e6c13ad2.css.map",
+    "main.a1ccdf07.js.map": "/SPA-new/static/js/main.a1ccdf07.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.a1ccdf07.js"
+  ]
+}
